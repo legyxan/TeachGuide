@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TeachGuide — путеводитель для педагогов</title>
+<meta name="claude:search" content="TeachGuide MVP 2: веб-путеводитель для новых и действующих сотрудников Сосновоборского техникума «Импульс» как дополнение к сайту satehm.ru. Обзор, путеводитель по кабинетам и контактам, справочник с маршрутом адаптации, добровольные достижения, справочный помощник, управление; панель доступности и версия для слабовидящих.">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+<div class="a11y" role="region" aria-label="Версия для слабовидящих"><div class="wrap">
+<span>Размер шрифта</span><button data-fs="100" aria-label="Обычный">А</button><button data-fs="120" aria-label="Крупный">А</button><button data-fs="140" aria-label="Очень крупный">А</button>
+<span>Цветовая схема</span><button data-sc="default" aria-label="Стандартная">А</button><button data-sc="bw" aria-label="Чёрное на белом">А</button><button data-sc="wb" aria-label="Белое на чёрном">А</button><button data-sc="blue" aria-label="Синее на голубом">А</button>
+<span>Изображения</span><button id="imgs">Отключить</button>
+<button id="lv">Версия для слабовидящих</button>
+</div></div>
+<header class="banner"><div class="wrap"><div class="t">КГБПОУ «Сосновоборский многопрофильный техникум «ИМПУЛЬС»<small>имени Героя Российской Федерации Ю.Л. Воробьёва</small></div><div class="p">TeachGuide<small>Раздел для сотрудников · MVP 2</small></div></div></header>
+<div class="shell wrap"><nav class="side" id="menu" aria-label="Разделы TeachGuide"></nav><main id="view"></main></div>
+<footer><div class="wrap"><div class="copy">© 2026 Сосновоборский многопрофильный техникум «ИМПУЛЬС» имени Героя Российской Федерации Ю.Л. Воробьёва</div></div></footer>
+<script src="js/core/config.js"></script>
+<script src="js/data/guide.js"></script>
+<script src="js/data/handbook.js"></script>
+<script src="js/data/steps.js"></script>
+<script src="js/core/utils.js"></script>
+<script src="js/core/a11y.js"></script>
+<script src="js/pages/overview.js"></script>
+<script src="js/pages/guide.js"></script>
+<script src="js/pages/handbook.js"></script>
+<script src="js/pages/achievements.js"></script>
+<script src="js/pages/assistant.js"></script>
+<script src="js/pages/manage.js"></script>
+<script src="js/router.js"></script>
+</body>
+</html>

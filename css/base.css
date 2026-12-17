@@ -1,0 +1,14 @@
+:root{--bg:#fff;--sf:#fff;--tx:#354052;--mu:#5f6b7e;--ac:#0063b0;--acx:#fff;--ac2:#f2f8fc;--bd:#e3e8ee;--ok:#1d8a4e;--wn:#fff4d6;--wt:#6b4e00;--hd:#0063b0;--hdtx:#fff;--ft:#2862ac}
+[data-scheme=bw]{--bg:#fff;--sf:#fff;--tx:#000;--mu:#000;--ac:#000;--acx:#fff;--ac2:#fff;--bd:#000;--ok:#000;--wn:#fff;--wt:#000;--hd:#000;--hdtx:#fff;--ft:#000}
+[data-scheme=wb]{--bg:#000;--sf:#000;--tx:#fff;--mu:#fff;--ac:#ffe600;--acx:#000;--ac2:#1a1a1a;--bd:#fff;--ok:#ffe600;--wn:#000;--wt:#ffe600;--hd:#000;--hdtx:#ffe600;--ft:#000;color-scheme:dark}
+[data-scheme=blue]{--bg:#9dd1ff;--sf:#c8e5ff;--tx:#063462;--mu:#063462;--ac:#063462;--acx:#9dd1ff;--ac2:#b4dbff;--bd:#063462;--ok:#063462;--wn:#c8e5ff;--wt:#063462;--hd:#063462;--hdtx:#9dd1ff;--ft:#063462}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]):not([data-scheme]){--bg:#10141f;--sf:#1a2030;--tx:#e8ecf5;--mu:#9aa5bd;--ac:#7b9bff;--acx:#10141f;--ac2:#232d4d;--bd:#2c3550;--ok:#4cc789;--wn:#3a3112;--wt:#f1d98a;--hd:#1a2a52;--hdtx:#fff;--ft:#0b0f1a;color-scheme:dark}}
+:root[data-theme=dark]:not([data-scheme]){--bg:#10141f;--sf:#1a2030;--tx:#e8ecf5;--mu:#9aa5bd;--ac:#7b9bff;--acx:#10141f;--ac2:#232d4d;--bd:#2c3550;--ok:#4cc789;--wn:#3a3112;--wt:#f1d98a;--hd:#1a2a52;--hdtx:#fff;--ft:#0b0f1a;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:1rem/1.55 Arial,"Segoe UI",system-ui,sans-serif}
+h1{font-size:1.5rem;margin:0 0 .4rem;color:var(--ac);text-transform:uppercase}
+h2{font-size:1.1rem;margin:1.6rem 0 .7rem;color:var(--ac);border-bottom:2px solid var(--ac);padding-bottom:.3rem;text-transform:uppercase}
+a{color:var(--ac)}.wrap{max-width:1100px;margin:0 auto;padding:0 1rem}
+html.noimg img,html.noimg svg{display:none}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
